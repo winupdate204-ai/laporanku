@@ -1,0 +1,9 @@
+﻿# Node modules
+node_modules/
+# Supabase config (contains anon key)
+supa/config.js
+# Env files
+.env
+.DS_Store
+dist/
+build/
